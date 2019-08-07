@@ -1,5 +1,23 @@
 MORE to be posted **_Thursday_**
 
+STEPS FOR BUILDING LCD BOARD
+- open kit
+- set aside the (QTY 2) 3-header pin sets, and the full row of header pins 
+- - (these are not used now)
+- - the 3-pin sets are used to solder onto the add on board if you need ICSP pins
+- - the extra full row of header pins is just in case I missed some, and for further hacking
+- Take the 4 header-pin set and solder onto the LCD, end opposite the pins with the yellow supports
+- - solder in the same orientation as the yellow pins
+- - in the 4-hole section of the LCD for the SD card
+- INSERT THE SD EXTENSION CABLE INTO THE RED LCD BOARD SD MINI SOCKET
+- - If you don't do this BEFORE SOLDERING the LCD to the Add-on board, you will NOT be able to use the SD Mini slot
+- confirm holes along the sides of the add on board are clean/open
+- - some of the ones I built had solder in them from the factory
+- seat the LCD into the add-on board
+- - this may take some doing.  I used pliers to assist (BUT DON'T OVER DO!!!  IT'S A FINESE THING)
+- Solder the pins to hold the LCD into the add-on badge
+- - I found the pins soldered easier if I cut them down before soldier (allows better heat transfer to pad and pins)
+
 
 
 *************************  STEPS for BUILDING MAP BAORD  ********************************
@@ -45,22 +63,4 @@ MORE to be posted **_Thursday_**
 - - solder the cut black wire 
 - - - to the right side of the LED
 
-
-STEPS FOR BUILDING LCD BOARD
-- open kit
-- set aside the (QTY 2) 3-header pin sets, and the full row of header pins 
-- - (these are not used now)
-- - the 3-pin sets are used to solder onto the add on board if you need ICSP pins
-- - the extra full row of header pins is just in case I missed some, and for further hacking
-- Take the 4 header-pin set and solder onto the LCD, end opposite the pins with the yellow supports
-- - solder in the same orientation as the yellow pins
-- - in the 4-hole section of the LCD for the SD card
-- INSERT THE SD EXTENSION CABLE INTO THE RED LCD BOARD SD MINI SOCKET
-- - If you don't do this BEFORE SOLDERING the LCD to the Add-on board, you will NOT be able to use the SD Mini slot
-- confirm holes along the sides of the add on board are clean/open
-- - some of the ones I built had solder in them from the factory
-- seat the LCD into the add-on board
-- - this may take some doing.  I used pliers to assist (BUT DON'T OVER DO!!!  IT'S A FINESE THING)
-- Solder the pins to hold the LCD into the add-on badge
-- - I found the pins soldered easier if I cut them down before soldier (allows better heat transfer to pad and pins)
 
