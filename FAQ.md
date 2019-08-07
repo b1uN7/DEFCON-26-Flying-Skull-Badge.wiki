@@ -1,5 +1,3 @@
-# FAQ
-
 Here you will find a community's worth of knowledge as we post our questions (and the answers as we find them).
 
 Format: 
