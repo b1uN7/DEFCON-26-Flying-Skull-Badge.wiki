@@ -1,0 +1,318 @@
+ATMEL ATMEGA32U4 / ARDUINO LEONARDO
+
+  # = PWM
+
+ NOTE: Pins listed TWICE if both Analog and Digital!
+       (Once under D, then AGAIN under A)
+
+				 Optional
+ Arduino 	Dedicated	to Add-on	 #	Physical	PWM		Special
+ Pins		to Badge $	Board @		PWM	Pin		Ability		Purpose
+------------------------------------------------------------------------------------------------------------------------
+ D0							PD2 = 20			RXD1/INT2
+ D1							PD3 = 21			TXD1/INT3
+ D2							PD1 = 19	SDA		SDA/INT1
+ D3						#	PD0 = 18	PWM8/SCL	OC0B/SCL/INT0
+ D4  ~ A6	$					PD4 = 25			ADC8
+ D5		$				#	PC6 = 31			OC3A/#OC4A
+ D6  ~ A7			@		#	PD7 = 27	FastPWM		#OC4D/ADC10
+ D7				@			PE6 = 1				INT6/AIN0
+
+ D8  ~ A8			@			PB4 = 28			ADC11/PCINT4
+ D9  ~ A9			@		#	PB5 = 29	PWM16		OC1A/#OC4B/ADC12/PCINT5
+ D10 ~ A10			@		#	PB6 = 30	PWM16		OC1B/0c4B/ADC13/PCINT6
+ D11						#	PB7 = 12	PWM8/16		0C0A/OC1C/#RTS/PCINT7
+ D12 ~ A11						PD6 = 26			T1/#OC4D/ADC9
+ D13						#	PC7 = 32	PWM10		CLK0/OC4A
+
+ New pins D14..D17 to map SPI port to digital pins
+ D14 (MISO)					@	PB3 = 11			MISO,PCINT3
+ D15 (SCK)					@	PB1 = 9				SCK,PCINT1
+ D16 (MOSI)					@	PB2 = 10			MOSI,PCINT2
+ D17 (SS)(RXLED)				@	PB0 = 8				RXLED,SS/PCINT0
+ D18 ~ A0	$					PF7 = 12			ADC7
+ D19 ~ A1						PF6 = 37			ADC6
+ D20 ~ A2						PF5 = 38			ADC5
+ D21 ~ A3						PF4 = 3				ADC4
+ D22 ~ A4			@			PF1 = 40			ADC1
+ D23 ~ A5	$--RESISTER?--	@			PF0 = 41			ADC0
+ D30     (TXLED)					PD5 = 22			XCK1
+
+ A0 ~ D18	$					PF7 = 36			ADC7
+ A1 ~ D19						PF6 = 37			ADC6
+ A2 ~ D20 						PF5 = 38			ADC5
+ A3 ~ D21 						PF4 = 39			ADC4
+ A4 ~ D22			@			PF1 = 40			ADC1
+ A5 ~ D23 	$--RESISTER?--	@			PF0 = 41			ADC0
+ A6 ~ D4						PD4 = 25			ADC8
+ A7 ~ D6			@		#	PD7 = 27	FastPWM		#OC4D/ADC10
+ A8 ~ D8			@			PB4 = 28			ADC11/PCINT4
+ A9 ~ D9			@		#	PB5 = 29	PWM16		OC1A/#OC4B/ADC12/PCINT5
+ A10 ~ D10			@		#	PB6 = 30	PWM16		OC1B/0c4B/ADC13/PCINT6
+ A11 ~ D12						PD6 = 26			T1/#OC4D/ADC9
+
+ HWB							PE2 = 33			HWB
+
+ NOTES: 
+		--RESISTER?-- Means if a resister has been placed to allow:
+ 					Reading Vin v (north/south placement)
+					Pass thru to Header Pin Socket (East/West placement)
+
+		3.3v - Pass-thru to Add-On board, used to create 3.3v plane on Badge Side of Add On Board
+		5v  -  Pass-thru to Add-On board, used to create a 5v plane on LCD Side of the Add On Board
+		Vin - Isolated via J4, not used
+		A0		- Teeth Buttons on		BADGE (Uses Analog pin and resister ladder to map to switches! 
+											Pin probably shouldn't be used for anything else)
+		D22(A4) 	- SD_CS on 			ADD-ON BOARD  (Uses Analog pin as Digital pin 22!)
+		A5		- Measures Vin V on	BADGE (if resister is added to badge to connect it)	
+		A5		- Pass Thru to 		ADD-ON BOARD (if resister is added to badge to connect it)	
+		D4 		- WS2812B LEDS on 		BADGE (Pin probably shouldn't be used for anything else)
+		D5 		- SPEAKER(Digital-PWM)	BADGE (Pin probably shouldn't be used for anything else)
+		D6	 	- LCD/TFT IRQ Pin on 	ADD-ON BOARD  
+		D7	 	- Touch Screen CS on 	ADD-ON BOARD  
+		D8 		- LCD/TFT Reset on 	ADD-ON BOARD  
+		D9		- LCD/TFT DC Pin on	ADD-ON BOARD
+		D10		- LCD/TFT CS Pin on	ADD-ON BOARD
+		
+** Usage Depends on Switch Position on 	ADD-ON Board **
+		D11/D16 - SWITCH for Pass-thru to Pin 11, or MOSI (D16) (SPECIFIC to ICSP for Leonardo)
+		D12/D17 - SWITCH for Pass-thru to Pin 12, or MISO (D17) (SPECIFIC to ICSP for Leonardo)
+		D13/D18 - SWITCH for Pass-thru to Pin 13, or SCLK (D18) (SPECIFIC to ICSP for Leonardo)
+
+
+  Code updated by B1un7 2019 for DC26 Flying Badge
+
+  This example shows how use the utility libraries on which the
+  SD library is based in order to get info about your SD card.
+  Very useful for testing a card when you're not sure whether its working or not.
+
+  The circuit:
+    SD card attached to SPI bus as follows:
+ ** MOSI - pin 11 on Arduino Uno/Duemilanove/Diecimila
+ ** MISO - pin 12 on Arduino Uno/Duemilanove/Diecimila
+ ** CLK - pin 13 on Arduino Uno/Duemilanove/Diecimila
+ ** CS - depends on your SD card shield or module.
+ 		Pin 4 used here for consistency with other Arduino examples
+    
+
+    ** FOR LEONARDO: Info provided by B1un7, March 2019
+    For use with 2.4" 240x320 SPI TFT LCD Serial 240*320 ILI9341 PCB Adapter SD
+    To use the SD adapter on this TFT display requires a 3.3v Bidirectional 
+    Voltage-Level Translator such as TXB0108, as this diplay and SD socket use 3.3v.
+
+    WIRING:
+
+      ICSP Pins:
+      MISO 1  2 +VCC
+      SCK  3  4 MOSI
+      RST  5  6 GND
+  
+      Bidirectional Voltage-Level Translator (such as TXB0108)
+                        A SIDE        B SIDE
+                         3.3v  ______  5v
+                        A1 -- [      ] -- B1
+     LEONARDO    3.3v - VccA- [      ] -- VccB - 5v            LEONARDO
+          LCD  SD_SCK - A2 -- [      ] -- B2 - ICSP Pin 3 SCK  LEONARDO
+          LCD SD_MISO - A3 -- [      ] -- B3 - ICSP Pin 1 MISO LEONARDO
+          LCD SD_MOSI - A4 -- [      ] -- B4 - ICSP Pin 4 MOSI LEONARDO
+          LCD   SD_CS - A5 -- [      ] -- B5 - Pin A4/D22      LEONARDO
+                        A6 -- [      ] -- B6
+                        A7 -- [      ] -- B7
+                        A8 -- [      ] -- B8
+                        OE -- [______] -- GND ~ GND            LEONARDO
+                        
+*  NOTE: You ALSO need to connect the LCD GND to  GND on LEONARDO
+*        You ALSO need to connect the LCD VCC to 3.3v on LEONARDO
+*/
+
+
+  For writing text to the screen:
+  setTextFont(1)
+   max coor. are:
+   (0,0)           (52,0)
+   (0,33)          (52,33)
+   
+   at setTextFont(2) max coor. are:
+   (0,0)           (51,0)
+   (0,52)          (51,52)
+   at setTextFont(3) max coor. are:
+   (0,0)           (50,0)
+   (0,34)          (50,34)
+
+   For printing to eyes:
+    Center of left eye: x = 55, y = 60
+    Center of right eye: x = 270, y = 60
+    Center of left eye: x = 160, y = 180
+    To print generic circles in these locations:
+     radius of 50 pixels works well
+     tft.fillCircle(55, 60, 50, ILI9341_LIGHTPINK);
+     tft.fillCircle(270, 60, 50, ILI9341_LIGHTPINK);
+     tft.fillCircle(160, 180, 30, ILI9341_LIGHTPINK);
+
+
+pinModes():
+https:www.baldengineer.com/when-to-use-arduinos-pinmode-and-why.html
+
+On power-up, all pins initialize as a digital high-impedance INPUT
+Analog Input
+
+Analog Input pins are used to measure a voltage. Sometimes I see people use Arduino’s pinMode() to configure it as an INPUT. However, this is not necessary, for two reasons.
+
+    pinMode() sets up a pin for use as a digital input, not analog input.
+    When calling analogRead(), it reconfigures the Analog Pin for “input.”
+I still call pinMode() in my setup() function for analog pins. This way when I glance at the code, I know which pins I am using–and how.
+
+if pinMode() is called with INPUT, the internal pull-up resistor is explicitly disabled.  However, when pinMode() is called with INPUT_PULLUP, the pull-up will be enabled.  You can still override the state of the pin after pinMode() has been called by using digitalWrite(), like in pre-1.0.1.
+Conclusion
+
+So when it comes down to it, when do you use Arduino pinMode()?  The only time you MUST call pinMode() is to set up a pin for use as a digital OUTPUT.  As a best practice, if you plan to use a pin as a digital INPUT or analog OUTPUT (PWM), you should call pinMode() in setup(), even though it is optional.  That way when you, or someone else, reads your code, you quickly see the pins in use.
+
+INPUT_PULLUP. This effectively inverts the behavior of the INPUT mode, where HIGH means the sensor is off, and LOW means the sensor is on. 
+
+
+https://github.com/arduino/ArduinoCore-avr/blob/master/variants/leonardo/pins_arduino.h
+ Mapping of analog pins as digital I/O
+ A6-A11 share with digital pins
+#define PIN_A0   (18)
+#define PIN_A1   (19)
+#define PIN_A2   (20)
+#define PIN_A3   (21)
+#define PIN_A4   (22)
+#define PIN_A5   (23)
+#define PIN_A6   (24)
+#define PIN_A7   (25)
+#define PIN_A8   (26)
+#define PIN_A9   (27)
+#define PIN_A10  (28)
+#define PIN_A11  (29)
+
+ =======================================================================
+CODE BASED UPON:
+
+  This is our GFX example for the Adafruit ILI9341 Breakout and Shield
+  ----> http://www.adafruit.com/products/1651
+
+  Check out the links above for our tutorials and wiring diagrams
+  These displays use SPI to communicate, 4 or 5 pins are required to
+  interface (RST is optional)
+  Adafruit invests time and resources providing this open source code,
+  please support Adafruit and open-source hardware by purchasing
+  products from Adafruit!
+
+  Written by Limor Fried/Ladyada for Adafruit Industries.
+  MIT license, all text above must be included in any redistribution
+ =======================================================================
+
+  
+ ***********************************************************************/
+
+
+IF YOU PLAN TO USE THE ADD ON BOARD WITHOUT THE LCD AND CONNECT THE ICSP
+SOCKETS OF THE ADD ON BOARD TO THE ICSP PINS OF ANY ARDUINO BASED BOARD
+KNOW THAT THE TRACES AROUND THE ADD ON BOARD VIN PIN (2) NEED TO BE CUT 
+OR IT WILL CROSS 3.3V AND 5V!!  
+
+             3.3V PLAIN
+________________     _____________ 
+                \   /
+                 X X CUT HERE
+D14_MISO_SDO  O   O  VIN
+      D15_SCK O   O  D16_MOSI_SDI
+        RESET O   O  GND
+
+
+
+*************************  EEPROM on Add-On Board Info  ********************************
+The Microchip Technology Inc. 24LC256 is a 32K x 8 (256 Kbit) Serial Electrically Erasable PROM, 
+EEPROM, capable of operation across a broad voltage range (1.7V to 5.5V)
+
+Since the chip is 256kBITS, and we will be using it to store characters and numbers from 0-255,
+all our data will be in SINGLE BYTE formats (8-bit chars and numbers 0-255 uses 8 bits).
+
+256 kbits/8 bits is 32 KBytes we can store (or 32,000 characters/numbers)
+
+We address each byte by the byte number.  
+Therefore to read the first byte we can store, we would send a read request for address 0
+Therefore to read the last byte we can store, we would send a read request for address 31,999
+(remember 0-31999 is 320000 addresses)
+
+I have set up the program to use the LAST ## Byte Addresses for the following:
+ADDRESS(es)	    		Use
+-------------		--------------
+31,991-31,999		Stores the word FORMATTED, used to check if the chip has been set up for us
+31,990			User's eye choice, by number (bitmap file number; #.bmp; max of 255 eye files)
+31,889			User's sound byte by number (1 to max of 24 ring tones)
+(note that sound clips are stored by addresses by the 500 bytes, starting at 20,000, to 31,000
+(first ring tone is at address 20,000, second ring tone at 20,500 etc...)
+31,888			User's Preferred RGB LED Style (used to turn on that pattern when 
+				proper tooth button pressed, max of 255 styles)
+
+
+
+
+
+
+
+
+*************************  STEPS for BUILDING MAP BAORD  ********************************
+- solder caps and filter
+- solder ICs
+- solder antenna 
+- Prepare for front power LED Move
+- - move to the right, solder left edge of LED to right pad
+- - cut the black wire completely off one of the 2-battery holders
+- - - ** this battery holder will now be the back left battery holder
+- - solder the cut black wire 
+- - - large top pad on the 3.3 v-reg
+- solder speaker on back
+- move front LED and solder to 3.3 v-reg
+- LCD Screen socket: bend and solder
+- joy sticks
+- - Dark Green joystick on left
+- - bend 3 pins from outside in slightly \ | /
+- - bend corner pins our slightly at 45 away from badge 
+- - start from bottom pins then side pins
+- - ensure the 3 pins of each pot come through
+- Header Socket pins soldered
+- prep back left battery socket
+- - ensure the black wire is totally cut off
+- - shorten red wire to 1/4" and tin end
+- prep back right battery socket
+- - mount to back of map with double sided tape along right edge
+- - thread red/blk wires through the header socket pins
+- - solder black wire to neg (back right) battery hole
+- - solder red wire to black terminal of left battery socket
+- solder the left battery socket 1/4" red wire to left battery hole on back of map board
+- mount left battery socket to map board with double-sided tape just below the 
+- Thread LCD Screen wire to from front through to back of badge
+- - wrap around socket and connect
+- Put the Joy Sticks on
+- - Finish by putting the skull caps on the joy sticks!
+- - - invert the cap on a finger
+- - - - Roll inside out down the thumb or index finger
+- - - Balance on the top of the joy stick
+- - - - Line up the skull inside the rolled cap so it has the proper orientation
+- - - - Roll down the edge of the cap at one point and roll it around the rest of the joy stick
+- Finalizing the front power LED Move
+- - solder the cut black wire 
+- - - to the right side of the LED
+
+
+STEPS FOR BUILDING LCD BOARD
+- open kit
+- set aside the (QTY 2) 3-header pin sets, and the full row of header pins 
+- - (these are not used now)
+- - the 3-pin sets are used to solder onto the add on board if you need ICSP pins
+- - the extra full row of header pins is just in case I missed some, and for further hacking
+- Take the 4 header-pin set and solder onto the LCD, end opposite the pins with the yellow supports
+- - solder in the same orientation as the yellow pins
+- - in the 4-hole section of the LCD for the SD card
+- INSERT THE SD EXTENSION CABLE INTO THE RED LCD BOARD SD MINI SOCKET
+- - If you don't do this BEFORE SOLDERING the LCD to the Add-on board, you will NOT be able to use the SD Mini slot
+- confirm holes along the sides of the add on board are clean/open
+- - some of the ones I built had solder in them from the factory
+- seat the LCD into the add-on board
+- - this may take some doing.  I used pliers to assist (BUT DON'T OVER DO!!!  IT'S A FINESE THING)
+- Solder the pins to hold the LCD into the add-on badge
+- - I found the pins soldered easier if I cut them down before soldier (allows better heat transfer to pad and pins)
+
