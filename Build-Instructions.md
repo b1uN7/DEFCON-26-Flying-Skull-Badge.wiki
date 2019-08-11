@@ -1,4 +1,9 @@
- GETTING STARTED WITH THE BADGE BY POWERING IT UP
+Page Links:
+* [Getting Started](#getting-started)
+
+## Getting Started
+
+ WITH THE BADGE BY POWERING IT UP
  To get started, the first step is to power up the badge!!  Do so by:
 - Cutting the provided red/black cable in half
 - Solder the FEMALE half to the 3 AA (or AAA) battery pack
@@ -69,4 +74,6 @@
 - - solder the cut black wire 
 - - - to the right side of the LED
 
+ [Next Case]
+(#anchors-in-markdown)
 
