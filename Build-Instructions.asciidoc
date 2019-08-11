@@ -1,6 +1,14 @@
-MORE to be posted **_Thursday_**
+ GETTING STARTED WITH THE BADGE BY POWERING IT UP
+ To get started, the first step is to power up the badge!!  Do so by:
+- Cutting the provided red/black cable in half
+- Solder the FEMALE half to the 3 AA (or AAA) battery pack
+- Solder the MALE half to the Skull Badge on the side with the components (*BE SURE TO GET RED to +, BLACK to -)
+- Turn the badge on buy moving the switch on the right top bone from FCU POWERED to BADGE POWERED, if not already in that position.
+- If you did is correctly, the badge should power up and POST (Power On Self Test) with the sound of a music scale and the lighting of all the REG LEDs (all red, then all blue, then all green, then off)
+- Finish by velcro-ing the battery back on the back, onto of the main IC, near the top of the skull, lower half resting agains the header pin sockets D10 to D1
+- If you plan on flying the badge, be sure to place velcro along the top side of the header pin sock and the battery socket connected to the badge, to hold the socket in place while flying (so as not to interfere with the spinning blades)
 
-STEPS FOR BUILDING LCD BOARD
+ STEPS FOR BUILDING LCD BOARD
 - open kit
 - set aside the (QTY 2) 3-header pin sets, and the full row of header pins 
 - - (these are not used now)
@@ -18,9 +26,7 @@ STEPS FOR BUILDING LCD BOARD
 - Solder the pins to hold the LCD into the add-on badge
 - - I found the pins soldered easier if I cut them down before soldier (allows better heat transfer to pad and pins)
 
-
-
-*************************  STEPS for BUILDING MAP BAORD  ********************************
+ STEPS for BUILDING MAP BAORD 
 - solder caps and filter
 - solder ICs
 - solder antenna 
