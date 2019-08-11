@@ -1,5 +1,7 @@
 Page Links:
 * [Getting Started](#getting-started)
+* [Building the LCD Board](#steps-for-building-lcd-board)
+* [Getting Started](#getting-started)
 
 ## Getting Started
 
@@ -13,7 +15,7 @@ Page Links:
 - Finish by velcro-ing the battery back on the back, onto of the main IC, near the top of the skull, lower half resting agains the header pin sockets D10 to D1
 - If you plan on flying the badge, be sure to place velcro along the top side of the header pin sock and the battery socket connected to the badge, to hold the socket in place while flying (so as not to interfere with the spinning blades)
 
- STEPS FOR BUILDING LCD BOARD
+## STEPS FOR BUILDING LCD BOARD
 - open kit
 - set aside the (QTY 2) 3-header pin sets, and the full row of header pins 
 - - (these are not used now)
