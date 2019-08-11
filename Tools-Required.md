@@ -3,7 +3,7 @@ To **_build_** the badge, you will need, at a _minimum_, the following tools:
 * Wire Cutters
 * Electrical Tape
 
-Other _Recommended_ Tools include:
+Other _recommended_ tools include:
 * Multimeter
 * Tweezers
 
