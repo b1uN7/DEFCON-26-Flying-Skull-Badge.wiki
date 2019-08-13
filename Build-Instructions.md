@@ -6,7 +6,9 @@ Page Links:
 ## Getting Started
 
  WITH THE BADGE BY POWERING IT UP
+
 [YouTube Video on Steps to Power Up and Use YOUR BADGE!!](https://youtu.be/RTE5jPerCiI)
+
  To get started, the first step is to power up the badge!!  Do so by:
 - Cutting the provided red/black cable in half
 - Solder the FEMALE half to the 3 AA (or AAA) battery pack
