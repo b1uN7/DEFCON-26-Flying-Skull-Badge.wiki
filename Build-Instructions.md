@@ -7,7 +7,7 @@ Page Links:
 
  WITH THE BADGE BY POWERING IT UP
 
-[YouTube Video on Steps to Power Up and Use YOUR BADGE!!](https://youtu.be/RTE5jPerCiI)
+[YouTube Video on Steps to Power Up and Use __YOUR BADGE__!!](https://youtu.be/RTE5jPerCiI)
 
  To get started, the first step is to power up the badge!!  Do so by:
 - Cutting the provided red/black cable in half
@@ -32,11 +32,11 @@ Page Links:
 - confirm holes along the sides of the add on board are clean/open
 - - some of the ones I built had solder in them from the factory
 - seat the LCD into the add-on board
-- - this may take some doing.  I used pliers to assist (BUT DON'T OVER DO!!!  IT'S A FINESE THING)
+- - this may take some doing.  I used pliers to assist (BUT DON'T OVER DO!!!  IT'S A FINESSE THING)
 - Solder the pins to hold the LCD into the add-on badge
 - - I found the pins soldered easier if I cut them down before soldier (allows better heat transfer to pad and pins)
 
- STEPS for BUILDING MAP BAORD 
+ STEPS for BUILDING MAP BOARD 
 - solder caps and filter
 - solder ICs
 - solder antenna 
