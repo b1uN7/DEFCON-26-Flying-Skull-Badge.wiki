@@ -7,7 +7,7 @@ Page Links:
 
  WITH THE BADGE BY POWERING IT UP
 
-[YouTube Video on Steps to Power Up and **Use __YOUR BADGE__!**](https://youtu.be/RTE5jPerCiI)
+[YouTube Video on Steps to Power Up and **Use _YOUR BADGE_!!**](https://youtu.be/RTE5jPerCiI)
 
  To get started, the first step is to power up the badge!!  Do so by:
 - Cutting the provided red/black cable in half
