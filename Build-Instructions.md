@@ -1,7 +1,7 @@
 Page Links:
 * [Getting Started](#getting-started)
 * [Building the LCD Board](#steps-for-building-lcd-board)
-* [Getting Started](#getting-started)
+* [STEPS for BUILDING MAP BOARD](#steps-for-building-map-board)
 
 ## Getting Started
 
@@ -36,7 +36,7 @@ Page Links:
 - Solder the pins to hold the LCD into the add-on badge
 - - I found the pins soldered easier if I cut them down before soldier (allows better heat transfer to pad and pins)
 
- STEPS for BUILDING MAP BOARD 
+## STEPS for BUILDING MAP BOARD 
 - solder caps and filter
 - solder ICs
 - solder antenna 
