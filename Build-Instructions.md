@@ -1,6 +1,7 @@
 Page Links:
 * [Getting Started](#getting-started)
 * [Building the LCD Board](#steps-for-building-lcd-board)
+* [Building the Flight Control Unit Board](_edit#steps-for-building-the-fcu)
 * [Building the Flight Control Unit Board](#steps_for_building_the_fcu)
 * [Part 1 Removing the FCU from the Syma X5](#part_1:_removing_the_fcu_from_the_syma_x5)
 * [STEPS for BUILDING MAP BOARD](#steps-for-building-map-board)
@@ -37,10 +38,12 @@ Page Links:
 - - this may take some doing.  I used pliers to assist (BUT DON'T OVER DO!!!  IT'S A FINESSE THING)
 - Solder the pins to hold the LCD into the add-on badge
 - - I found the pins soldered easier if I cut them down before soldier (allows better heat transfer to pad and pins)
-
+testing
 
 ## STEPS FOR BUILDING THE FCU
-steps for building the FCU Board
+Broken down into the steps for building the FCU Board
+- Part 1: Removing the FCU from the Syma X5
+- Part 2: Building the FCU Badge Board 
 
 ## PART 1: REMOVING THE FCU FROM THE SYMA X5
 [YouTube Video on Steps to remove the FCU from the Syma X5](https://youtu.be/5dDDRfKWZxI)
