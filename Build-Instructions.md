@@ -41,12 +41,30 @@ Page Links:
 testing
 
 ## STEPS FOR BUILDING THE FCU
-Broken down into the steps for building the FCU Board
+Broken down into _smaller_ steps for building the FCU Board
 - [Part 1 Removing the FCU from the Syma X5](#--part-1-removing-the-fcu-from-the-syma-x5)
 - [Part 2 Building the Badge Flight Control Unit Board](#--part-2-building-the-badge-flight-control-unit-board)
 
 ## - Part 1 Removing the FCU from the Syma X5
+Taking the Syma X5 apart for its Flight Control Unit (FCU), the red board inside it.  Also taking out the motors, gears, and gear shaft tubing for later use or spares.
+
 [YouTube Video on Steps to remove the FCU from the Syma X5](https://youtu.be/5dDDRfKWZxI)
+
+- Remove the screws holding the Syma X5 together
+- - the screw on each of the 4 caps protecting the gears
+- - - rotate and feel the amount of (or lack of) resistance on the gears by turning them with your finger.  There should _be no more then this amount of resistance when you put your badge together and install the gears!!_ 
+- - 4 main ones around the center
+- Separate the two halves
+- Pull the motors out, **_leaving the wiring intact_**!
+- Pull out the LED board on each leg
+- - From the inside, push the clip at the top of the red or green plastic cover to remove it
+- - _Carefully_, with a blunt object, push the LED boards out from the inside of the X5 shell
+- - Pull each LED board out through the hole the clip was secured in
+- Remove the 3 screws holding the red flight control unit board in place on the drone shell
+- Remove the power switch and camera board
+- - Held in place by the _two lower screws_ on the side of where the FCU was screwed in
+- - Lift the board out, but _**do not** pull it out by the wires_ as they are likely to break off if you do so
+- Set the shell with the gears to the side, for extracting the gears/shafts/bearing-sleeve later 
 
 ## - Part 2 Building the Badge Flight Control Unit Board
 
