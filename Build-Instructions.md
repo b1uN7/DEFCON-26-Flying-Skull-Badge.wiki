@@ -2,7 +2,8 @@ Page Links:
 * [Getting Started](#getting-started)
 * [Building the LCD Board](#steps-for-building-lcd-board)
 * [Building the Flight Control Unit Board](#steps-for-building-the-fcu)
-* [Part 1 Removing the FCU from the Syma X5](#part-1-removing-the-fcu-from-the-syma-x5)
+* [- Part 1 Removing the FCU from the Syma X5](#--part-1-removing-the-fcu-from-the-syma-x5)
+* [- Part 2 Building the Badge Flight Control Unit Board](#--part-2-building-the-badge-flight-control-unit-board)
 * [STEPS for BUILDING MAP BOARD](#steps-for-building-map-board)
 
 ## Getting Started
@@ -41,12 +42,13 @@ testing
 
 ## STEPS FOR BUILDING THE FCU
 Broken down into the steps for building the FCU Board
-- [Part 1 Removing the FCU from the Syma X5](#part-1-removing-the-fcu-from-the-syma-x5)
-- Part 2: Building the FCU Badge Board 
+- [Part 1 Removing the FCU from the Syma X5](#--part-1-removing-the-fcu-from-the-syma-x5)
+- [Part 2 Building the Badge Flight Control Unit Board](#--part-2-building-the-badge-flight-control-unit-board)
 
-## PART 1 REMOVING THE FCU FROM THE SYMA X5
+## - Part 1 Removing the FCU from the Syma X5
 [YouTube Video on Steps to remove the FCU from the Syma X5](https://youtu.be/5dDDRfKWZxI)
 
+## - Part 2 Building the Badge Flight Control Unit Board
 
 ## STEPS for BUILDING MAP BOARD 
 - solder caps and filter
