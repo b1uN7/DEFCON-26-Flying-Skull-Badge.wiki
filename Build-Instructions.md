@@ -50,9 +50,11 @@ Taking the Syma X5 apart for its Flight Control Unit (FCU), the red board inside
 
 [YouTube Video on Steps to remove the FCU from the Syma X5](https://youtu.be/5dDDRfKWZxI)
 
+- Remove the battery from its compartment inside the X5
+- - There is a hatch that holds the battery in, open and remove the battery
 - Remove the screws holding the Syma X5 together
-- - the screw on each of the 4 caps protecting the gears
-- - - rotate and feel the amount of (or lack of) resistance on the gears by turning them with your finger.  There should _be no more then this amount of resistance when you put your badge together and install the gears!!_ 
+- - The screw on each of the 4 caps protecting the gears
+- - - Rotate and feel the amount of (or lack of) resistance on the gears by turning them with your finger.  There should _be no more then this amount of resistance when you put your badge together and install the gears!!_ 
 - - 4 main ones around the center
 - Separate the two halves
 - Pull the motors out, **_leaving the wiring intact_**!
@@ -64,6 +66,7 @@ Taking the Syma X5 apart for its Flight Control Unit (FCU), the red board inside
 - Remove the power switch and camera board
 - - Held in place by the _two lower screws_ on the side of where the FCU was screwed in
 - - Lift the board out, but _**do not** pull it out by the wires_ as they are likely to break off if you do so
+- Thread the battery cable from the FCU out of the shell
 - Set the shell with the gears to the side, for extracting the gears/shafts/bearing-sleeve later 
 
 ## - Part 2 Building the Badge Flight Control Unit Board
