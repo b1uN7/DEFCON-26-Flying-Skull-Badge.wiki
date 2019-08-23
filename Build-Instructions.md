@@ -70,6 +70,22 @@ Taking the Syma X5 apart for its Flight Control Unit (FCU), the red board inside
 - Set the shell with the gears to the side, for extracting the gears/shafts/bearing-sleeve later 
 
 ## - Part 2 Building the Badge Flight Control Unit Board
+**_Preparing the FCU for Mounting_**
+- Organize the parts of the FCU
+- - Motors each laid out to their respective corners off the board
+- - LED boards placed together and twisted, just to keep them together
+- - Power switch and camera board _gently_ placed next to the FCU (_wires remain intact_!)
+- Take each motor set and cut the wires, _leaving approx 1.5 inches attached to the FCU_
+- - place motors aside for now, will need them when we put the motor mounts on the badge
+- Cut the LED board wires, leaving just enough attached to the board (say .25 inches) to see their color
+- - the LED boards can now be placed into you generic project box, as _we won't use them_
+- Trim and tin the ends of the motor wires still attached to the FCU 
+- - to prepare them to be soldered to the badge's FCU mounting board
+- - DO NOT APPLY HEAT to the WIRES for more the 3-4 SECONDS!!
+- - - There are diodes on the bottom of the FCU board that do NOT like heat, and WILL POP & BE DESTROYED if overheated.
+
+ 
+
 
 ## STEPS for BUILDING MAP BOARD 
 - solder caps and filter
