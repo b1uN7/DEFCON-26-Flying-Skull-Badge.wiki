@@ -72,7 +72,7 @@ Taking the Syma X5 apart for its Flight Control Unit (FCU), the red board inside
 ## - Part 2 Building the Badge Flight Control Unit Board
 **_Preparing the FCU for Mounting_**
 
-[YouTube Video on how to prepare the red FCU board from the Syma X5 and the badge's FCU mounting board](https://youtu.be/RTE5jPerCiI)
+[YouTube Video on how to prepare the red FCU board from the Syma X5 and the badge's FCU mounting board](https://youtu.be/R4xicgeznok)
 
 - Organize the parts of the FCU
 - - Motors each laid out to their respective corners off the board
