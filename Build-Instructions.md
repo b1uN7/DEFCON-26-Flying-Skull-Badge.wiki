@@ -71,18 +71,27 @@ Taking the Syma X5 apart for its Flight Control Unit (FCU), the red board inside
 
 ## - Part 2 Building the Badge Flight Control Unit Board
 **_Preparing the FCU for Mounting_**
+
+[YouTube Video on how to prepare the red FCU board from the Syma X5 and the badge's FCU mounting board](https://youtu.be/RTE5jPerCiI)
+
 - Organize the parts of the FCU
 - - Motors each laid out to their respective corners off the board
 - - LED boards placed together and twisted, just to keep them together
 - - Power switch and camera board _gently_ placed next to the FCU (_wires remain intact_!)
 - Take each motor set and cut the wires, _leaving approx 1.5 inches attached to the FCU_
-- - place motors aside for now, will need them when we put the motor mounts on the badge
+- - Place motors aside for now, will need them when we put the motor mounts on the badge
 - Cut the LED board wires, leaving just enough attached to the board (say .25 inches) to see their color
-- - the LED boards can now be placed into you generic project box, as _we won't use them_
+- - The LED boards can now be placed into you generic project box, as _we won't use them_
 - Trim and tin the ends of the motor wires still attached to the FCU 
-- - to prepare them to be soldered to the badge's FCU mounting board
-- - DO NOT APPLY HEAT to the WIRES for more the 3-4 SECONDS!!
-- - - There are diodes on the bottom of the FCU board that do NOT like heat, and WILL POP & BE DESTROYED if overheated.
+- - To prepare them to be soldered to the badge's FCU mounting board
+- - **_DO NOT APPLY HEAT to the WIRES_** for more then **_3-4 SECONDS_**!
+- - - There are _diodes_ on the bottom of the FCU board that _do NOT like heat_, and **_WILL POP & BE DESTROYED if overheated_**.
+- _Optional_ LED Repair
+- - If you so _desire_ (and are ok at surface mount soldering, or want to try it for the first time) there is a _green LED on the mounting board that needs to be rotated_
+- - - Was placed on the board in the wrong orientation, neg to pos, pos to neg
+- - _**NOT** required_, as the board is fully functional without it
+- - - Board was designed with a green and red LEDs on each side of the board, the green one on the opposite side works fine
+
 
  
 
