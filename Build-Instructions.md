@@ -93,6 +93,30 @@ Taking the Syma X5 apart for its Flight Control Unit (FCU), the red board inside
 - - - Board was designed with a green and red LEDs on each side of the board, the green one on the opposite side works fine
 
 
+**Attaching the FCU to the Badge's FCU Mounting Board**
+
+[YouTube Video on how to connect and secure the red FCU board from the Syma X5 to the badge's FCU mounting board](https://youtu.be/zcTHBf3KN8M)
+
+- Prepare the badge's FCU mounting board
+- - Tin the _motor pads_ 
+- - - Two per motor
+- - - 8 in total
+- - Tin the _LED pads_
+- - - One set for the red LEDs on the badge's FCU mounting board
+- - - One set for the green LEDs
+- - - 4 pads in total
+- - - Found on the rear or back of the badge's FCU mounting board, though wire color placement is found on the front
+- - - - _Yeah, I suck!  Build your own badge some time and we can share a beer over both our mistakes!_
+- Attach the red FCU to the badge's FCU mounting board _loosely_ with zip ties 
+- - Both holes on the left
+- - NOT the one on the top right
+- - - Need access to the LED wire pads on the RED FCU that would be blocked if this zip tie is placed
+- Solder the motor wires from the red FCU to their respective pads on the badge's FCU mounting board
+- - **_DO NOT APPLY HEAT to the WIRES_** for more then **_3-4 SECONDS_**!
+- - - There are _diodes_ on the bottom of the FCU board that _do NOT like heat_, and **_WILL POP & BE DESTROYED if overheated_**.
+- - _Heat the pad_ on the badge's FCU mounting board _first_, till molten
+- - _Then place the wire into the molten solder on the pad_, touching it to the soldering iron _**for no more then 3-4 seconds!**_
+
  
 
 
