@@ -86,6 +86,9 @@ Taking the Syma X5 apart for its Flight Control Unit (FCU), the red board inside
 - - To prepare them to be soldered to the badge's FCU mounting board
 - - **_DO NOT APPLY HEAT to the WIRES_** for more then **_3-4 SECONDS_**!
 - - - There are _diodes_ on the bottom of the FCU board that _do NOT like heat_, and **_WILL POP & BE DESTROYED if overheated_**.
+- - - - Diode part number is 1N5819HW-7-F, Schottky diode SOD-123 diode 40V 1A 
+- - - - - [Mouser](https://www.mouser.com/ProductDetail/Diodes-Incorporated/1N5819HW-7-F) sells them for about 25 cents each
+- - - - - [AliExpress](https://www.aliexpress.com/premium/1N5819HW%25252d7%25252dF.html) for about a penny a piece
 - _Optional_ LED Repair
 - - If you so _desire_ (and are ok at surface mount soldering, or want to try it for the first time) there is a _green LED on the mounting board that needs to be rotated_
 - - - Was placed on the board in the wrong orientation, neg to pos, pos to neg
@@ -116,12 +119,21 @@ Taking the Syma X5 apart for its Flight Control Unit (FCU), the red board inside
 - - - There are _diodes_ on the bottom of the FCU board that _do NOT like heat_, and **_WILL POP & BE DESTROYED if overheated_**.
 - - _Heat the pad_ on the badge's FCU mounting board _first_, till molten
 - - _Then place the wire into the molten solder on the pad_, touching it to the soldering iron _**for no more then 3-4 seconds!**_
+- - - Diode part number is 1N5819HW-7-F, Schottky diode SOD-123 diode 40V 1A 
+- - - - [Mouser](https://www.mouser.com/ProductDetail/Diodes-Incorporated/1N5819HW-7-F) sells them for about 25 cents each
+- - - - [AliExpress](https://www.aliexpress.com/premium/1N5819HW%25252d7%25252dF.html) for about a penny a piece
 - Solder the LED wires to from the red FCU to their respective pads on the badge's FCU mounting board
 - - - Found on the rear or back of the badge's FCU mounting board, though wire color placement is found on the front
 - - - - _Yeah, AGAIN, I suck!  Have you built your own badge yet so we can share a beer over both our mistakes?_
 - Solder wires from the red FCU board's _**B-**_ and _**B+**_ to the badge's FCU mounting board's **_+ Batt - pads_**
 - - Use a larger gauge wire to match the one from the battery cable on the red board, if possible.
 - - - Sorry, I did _not_ supply larger gauge wire in the kit (_Yeah, I SUCK, I KNOW!!_)
+- Time for some hot glue
+- - To the base of the antenna
+- - - Reinforces the soldered joint
+- - - - Point of failure, joint is weak and _may break if antenna moved too many times_
+- - To the bottom of the Power and Camera Port board, to attach it to the badge's FCU mounting board
+
 
  
 
