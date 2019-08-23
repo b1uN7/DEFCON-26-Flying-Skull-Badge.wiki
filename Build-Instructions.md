@@ -116,6 +116,12 @@ Taking the Syma X5 apart for its Flight Control Unit (FCU), the red board inside
 - - - There are _diodes_ on the bottom of the FCU board that _do NOT like heat_, and **_WILL POP & BE DESTROYED if overheated_**.
 - - _Heat the pad_ on the badge's FCU mounting board _first_, till molten
 - - _Then place the wire into the molten solder on the pad_, touching it to the soldering iron _**for no more then 3-4 seconds!**_
+- Solder the LED wires to from the red FCU to their respective pads on the badge's FCU mounting board
+- - - Found on the rear or back of the badge's FCU mounting board, though wire color placement is found on the front
+- - - - _Yeah, AGAIN, I suck!  Have you built your own badge yet so we can share a beer over both our mistakes?_
+- Solder wires from the red FCU board's _**B-**_ and _**B+**_ to the badge's FCU mounting board's **_+ Batt - pads_**
+- - Use a larger gauge wire to match the one from the battery cable on the red board, if possible.
+- - - Sorry, I did _not_ supply larger gauge wire in the kit (_Yeah, I SUCK, I KNOW!!_)
 
  
 
